@@ -1,0 +1,47 @@
+{
+  "name": "heating-store",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "22.x", "npm": ">=10 <12" },
+  "overrides": {
+    "deepmerge-ts": "^8.0.1",
+    "effect": "^3.22.1",
+    "postcss": "^8.5.23"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "tsx --env-file-if-exists=.env prisma/seed.ts",
+    "data:import-legacy-cms": "tsx --env-file-if-exists=.env scripts/migration/import-legacy-cms.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "admin:hash": "tsx scripts/hash-admin-password.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "bcryptjs": "^3.0.2",
+    "jose": "^6.0.11",
+    "next": "^15.5.31",
+    "nodemailer": "^10.0.13",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sanitize-html": "^2.18.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.14.0",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "@types/sanitize-html": "^2.16.2",
+    "prisma": "^6.19.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vitest": "^5.1.2"
+  }
+}

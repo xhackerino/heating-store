@@ -1,0 +1,14 @@
+.git
+.next
+node_modules
+out
+dist
+coverage
+public/000
+**/.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+uploads/*
+!uploads/.gitkeep
