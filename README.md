@@ -2,7 +2,7 @@
 
 An online store I designed and built for a heating equipment supplier: catalogue, product configurator, cart, order requests and an admin panel.
 
-> **This is the public version of a store that is live in production.** The code comes from the client's store. To protect their data, the company details, contacts, products, prices and pictures were replaced with placeholders, and the interface was translated into English. The original, with its full commit history, is in a private repository.
+> **This is the public version of a store that is live in production.** The code comes from the client's store. To protect their data, the company details, contacts, products, prices and pictures were replaced with placeholders, and the interface was translated into English. The original, with its full commit history, is in a private repository. I can share a link to the live store on request.
 
 ![Catalogue with filters](docs/catalog.png)
 
