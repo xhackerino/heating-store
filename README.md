@@ -1,8 +1,8 @@
 # Heating store
 
-An online store for heating equipment: catalogue, product configurator, cart, order requests and an admin panel. I built it for a client whose old site ran on a legacy CMS.
+An online store I designed and built for a heating equipment supplier: catalogue, product configurator, cart, order requests and an admin panel.
 
-> **This is a demo copy.** The company, contacts, products, prices and pictures here are fictional, and the interface has been translated into English. The original project, with the client's real data and full commit history, is in a private repository.
+> **This is the public version of a store that is live in production.** The code comes from the client's store. To protect their data, the company details, contacts, products, prices and pictures were replaced with placeholders, and the interface was translated into English. The original, with its full commit history, is in a private repository.
 
 ![Catalogue with filters](docs/catalog.png)
 
